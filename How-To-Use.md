@@ -1,5 +1,7 @@
 The best way to add custom keys is to use KubeJS to create the custom key items
 
+If you are creating rooms you want to add a door shape on the north side (if you are inside) this will make sure the rotation is applied correctly
+
 In your startup scripts
 
 ```js
