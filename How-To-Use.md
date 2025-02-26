@@ -3,8 +3,6 @@ The best way to add custom keys is to use KubeJS to create the custom key items
 If you are creating rooms you want to add a door shape on the north side (if you are inside) this will make sure the rotation is applied correctly
 
 In your startup scripts
-
-```js
 StartupEvents.registry('item', event => {
     //Create a custom key item like this
     event.create("test_key", 'roomopolis_key')
@@ -14,6 +12,8 @@ StartupEvents.registry('item', event => {
         .heightAdjustment(1)
         //keyBlock is optional and not needed, if a block is defined here keys will only work on that block
         .keyBlock("minecraft:iron_block")
+        //Is the key consumed when used (optional), if not present keys wont be used
+        .consumeKey(false)
 })
 ```
 
