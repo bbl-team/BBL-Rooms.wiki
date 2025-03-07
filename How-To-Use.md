@@ -16,6 +16,8 @@ StartupEvents.registry('item', event => {
         .keyBlock("minecraft:iron_block")
         //Is the key consumed when used (optional), if not present keys wont be used
         .consumeKey(false)
+        //frontAdjustment is optional and not needed, if a number is defined here the structure will be placed that many blocks in front of the block you click on as the player negative values work
+        .frontAdjustment(-10)
 })
 ```
 
