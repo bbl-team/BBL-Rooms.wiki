@@ -20,6 +20,8 @@ StartupEvents.registry('item', event => {
         .frontAdjustment(10)
 //remove door prents the placement removing a 2x1 door shape
 .removeDoor(false)
+        //When true the key can only be used on the side of the block clicked on, when false the key can be used on any side of the block, this is option and defaults to true if not present
+        .sideOnlyPlacement(false)
 })
 ```
 
