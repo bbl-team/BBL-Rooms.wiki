@@ -24,6 +24,8 @@ StartupEvents.registry('item', event => {
         .sideOnlyPlacement(false)
 //When true the player will require those blocks in there inventory to use the key, optional and defaults to false if not present
         .blocksRequired(true)
+//When true the template will be placed ignoring all strucutre checks and replacing all blocks in the area, options and defaults to false, false is normal checking and preventing if blocks are in the way
+        .overrideExistingBlocks(false)
 })
 ```
 
