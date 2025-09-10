@@ -22,7 +22,7 @@ StartupEvents.registry('item', event => {
         .removeDoor(false)
         //When true the key can only be used on the side of the block clicked on, when false the key can be used on any side of the block, this is option and defaults to true if not present
         .sideOnlyPlacement(false)
-         //When true keys can only be used on the top of a block, defaults to false 
+         //When true keys can only be used on the top of a block, defaults to false must set sideOnlyPlacement to false for it to work
          .topOnlyPlacement(true)
          //When true the player will require those blocks in there inventory to use the key, optional and defaults to false if not present
         .blocksRequired(true)
