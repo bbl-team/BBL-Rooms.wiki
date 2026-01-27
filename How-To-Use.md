@@ -33,7 +33,8 @@ StartupEvents.registry('item', event => {
         .doorRight(2)
         .doorUp(4)
         .doorDown(2)
-
+//Structures placed inside water when valid are automatically waterlogged by vanilla minecraft, using .replaceWaterLoggedBlocks(true) will paste the block without being waterlogged
+        .replaceWaterLoggedBlocks(true/false)
 
 })
 ```
